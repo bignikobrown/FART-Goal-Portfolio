@@ -28,6 +28,10 @@ h1, h2, p, small {
         }
     }
 }
+.nav-link:hover {
+        scale: 1.1;
+        transition: all 0.3s ease-in-out;
+}
 .side-image-left, .side-image-right {
     position: fixed;
     top: 50%;
@@ -61,20 +65,51 @@ h1, h2, p, small {
     margin: 0 auto;
 }
 .about {
+    background-color: #fff;
     display: block;
     margin: 0 auto;
     width: 40%;
     height: 50%;
     border-radius: 4px;
     outline: 3px solid #000;
-    margin-top: 96px;
+    margin-top: 160px;
+    margin-bottom: 104px;
     & p {
         font-size: 24px;
         max-width: 400px;
         margin: 0 auto;
-        margin-left: 16px;
+        margin-left: 10%;
     }
     & .about-title {
         font-size: 48px;
+        margin-left: 30%;
+    }
+    & small {
+        display: block;
+        text-align: center;
+        margin-top: 16px;
+    }
+}
+.about-image {
+    position: absolute;
+    display: block;
+    margin-top: -416px;
+    margin-left: 22%;
+}
+.footer-line {
+        background-color: #734F96;
+        border: none;
+        border-radius: 9px;
+        height: 8px;
+        width: 100%;
+}
+.pages {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+    & .original-characters:hover, .gallery:hover, .works:hover {
+        scale: 1.1;
+        transition: all 0.3s ease-in-out;
     }
 }
