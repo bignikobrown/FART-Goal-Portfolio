@@ -81,6 +81,7 @@ h1, h2, p, small {
         margin-left: 10%;
     }
     & .about-title {
+        margin-bottom: 16px;
         font-size: 48px;
         margin-left: 30%;
     }
@@ -107,7 +108,6 @@ h1, h2, p, small {
     display: flex;
     justify-content: center;
     text-align: center;
-
     & .original-characters:hover, .gallery:hover, .works:hover {
         scale: 1.1;
         transition: all 0.3s ease-in-out;
