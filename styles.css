@@ -4,6 +4,12 @@ h1, h2, p, small {
   font-weight: 400;
   font-style: normal;
 }
+.pages {
+    background-image: url("images/body-background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
 #logo-header {
     border-radius: 100%;
     height: 64px;
@@ -116,7 +122,6 @@ h1, h2, p, small {
     justify-content: center;
     text-align: center;
     margin-bottom: 104px;
-    background-color: #734F96;
     & img {
         height: 648px;
         width: 216px;
