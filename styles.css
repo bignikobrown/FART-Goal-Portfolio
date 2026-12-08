@@ -76,7 +76,9 @@ h1, h2, p, small {
     margin: 0 auto;
 }
 .about {
-    background-color: #fff;
+    background-image: url("images/body-background.png");
+    background-position: center;
+    background-repeat: no-repeat;
     display: block;
     margin: 0 auto;
     width: 35%;
@@ -89,17 +91,18 @@ h1, h2, p, small {
         font-size: 24px;
         max-width: 400px;
         margin: 0 auto;
-        margin-left: 10%;
+        margin-left: 5%;
     }
     & .about-title {
         margin-bottom: 16px;
         font-size: 48px;
         margin-left: 30%;
     }
-    & small {
+    & small a {
         display: block;
         text-align: center;
         margin-top: 16px;
+        color: #000;
     }
 }
 .about-image {
@@ -136,10 +139,7 @@ a {
 }
 .original-characters:hover, .works:hover, .gallery:hover {
     scale: 1.1;
-    transition: all 0.5s ease-in-out;
-}
-.works-image {
-    position: relative;
+    transition: all 0.3s ease-in-out;
 }
 figcaption {
     background-image: url("images/palceholder1.png");
@@ -157,4 +157,7 @@ figcaption {
         list-style-type: none;
         margin-left: -32px;
     }
+}
+html {
+    scroll-behavior: smooth;
 }
