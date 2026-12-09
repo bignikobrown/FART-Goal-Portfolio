@@ -58,10 +58,9 @@ h1, h2, p, small {
 }
 .page-title {
     text-align: center;
-    letter-spacing: 50%;
+    letter-spacing: 25%;
     & h1 {
         margin-top: -40px;
-
         font-size: 48px;
     }
     & h2 {
@@ -111,7 +110,9 @@ h1, h2, p, small {
     margin-top: -416px;
     margin-left: 21%;
     height: 416px;
-    width: 286px; 
+    width: 286px;
+    animation: aboutTransition 1s ease-in-out;
+    animation-timeline: view(50% 0%);
 }
 .footer-line {
         background-color: #734F96;
@@ -193,5 +194,25 @@ html {
     font-size: 16px;
 }
 .page-title-info {
-    transition: 2s ease-in-out;
+    animation: transitionIn 2s ease-in-out;
+}
+@keyframes transitionIn {
+    from {
+        opacity: 0;
+        letter-spacing: 0%;
+    }
+    to {
+        opacity: 1;
+        letter-spacing: 25%;
+    }
+}
+@keyframes aboutTransition {
+    from {
+        opacity: 0;
+        margin-left: 30%;
+    }
+    to {
+        opacity: 1;
+        margin-left: 21%;
+    }
 }
