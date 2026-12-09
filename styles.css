@@ -5,7 +5,7 @@ h1, h2, p, small {
   font-style: normal;
 }
 .pages {
-    background-image: url("images/body-background.png");
+    background-image: url("images/pages-background.png");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -76,7 +76,7 @@ h1, h2, p, small {
     margin: 0 auto;
 }
 .about {
-    background-image: url("images/body-background.png");
+    background-image: url("images/pages-background.png");
     background-position: center;
     background-repeat: no-repeat;
     display: block;
@@ -142,7 +142,7 @@ a {
     transition: all 0.3s ease-in-out;
 }
 figcaption {
-    background-image: url("images/palceholder1.png");
+    background-image: url("images/black-background.png");
     position: relative;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -191,4 +191,7 @@ html {
 }
 .works-paragraph {
     font-size: 16px;
+}
+.page-title-info {
+    transition: 2s ease-in-out;
 }
