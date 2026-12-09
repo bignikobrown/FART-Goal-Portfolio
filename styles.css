@@ -260,6 +260,26 @@ html {
     animation: transitionIn 2s ease-in-out;
 }
 
+.gallery-images {
+    object-fit: cover;
+    object-position: center;
+    height: 480px;
+    border: #000 solid 2px;
+}
+
+.gallery-pages {
+    display: flex;
+    justify-content: center;
+    
+}
+
+.gallery-photos {
+    display: flex;
+    list-style-type: none;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
 @keyframes transitionIn {
     from {
         opacity: 0;
