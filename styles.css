@@ -206,9 +206,16 @@ figcaption {
 }
 
 .footer-contact {
-    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 0px;
     padding-left: 480px;
     margin-right: 320px;
+    & a {
+        text-decoration: underline;
+        color: #000;
+    }
 }
 
 .footer-logo-gallery {
@@ -307,9 +314,13 @@ html {
     display: flex;
     list-style-type: none;
     flex-wrap: wrap;
-    justify-content: space-evenly;
     padding-left: 0;
+    justify-content: space-around;
     margin-left: 0;
+    & figure {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
 }
 
 .original-characters-photos {
