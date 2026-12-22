@@ -173,7 +173,6 @@ a {
 .works-image:hover,
 .gallery-image:hover {
     transition: all 0.3s ease-in-out;
-    filter: blur(1.5px);
 }
 
 .original-characters:hover,
@@ -372,5 +371,14 @@ html {
     to {
         opacity: 1;
         transform: translateY(0%);
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .side-image-left{opacity: 0;}
+    .side-image-right{opacity: 0;}
+    .pages {
+        display: flex;
+        flex-wrap: wrap;
     }
 }
