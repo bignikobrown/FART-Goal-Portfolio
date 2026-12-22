@@ -375,8 +375,10 @@ html {
 }
 
 @media screen and (max-width: 1000px) {
-    .side-image-left{opacity: 0;}
-    .side-image-right{opacity: 0;}
+    .side-image-left, .side-image-right{
+        opacity: 0;
+        pointer-events: none;
+    }
     .pages {
         display: flex;
         flex-wrap: wrap;
